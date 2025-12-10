@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Playwrite+US+Trad+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: url(https://cdn-pipeline-output.picsart.com/pipeline-output/b626bbd6-9e03-40ac-9c67-6354ad7bd6dd.jpeg)
+    no-repeat center/cover;
+  height: 100vh;
+  width: 100vw;
+}
+h1 {
+  font-size: 20px;
+  font-family: "Raleway", sans-serif;
+}
+
+.nav {
+  background-color: grey;
+  display: flex;
+  height: 50px;
+  width: 100%;
+}
+
+.pages {
+  list-style: none;
+  display: flex;
+  gap: 70px;
+  align-items: center;
+  color: white;
+}
+
+.login-button {
+  display: flex;
+  top: 0px;
+  right: 0px;
+  margin-left: 1100px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-size: 50px;
+  background-color: red;
+  height: 50px;
+  gap: 200px;
+}
+
+.footer {
+  background-color: grey;
+  height: 50px;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.info {
+  display: flex;
+  gap: 100px;
+  list-style: none;
+  color: white;
+  text-decoration: solid;
+}
